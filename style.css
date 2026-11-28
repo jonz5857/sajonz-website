@@ -61,30 +61,20 @@ header p {
     font-size: 12px;
 }
 
+
 .brand {
     display: flex;
-    flex-direction: column;
-    gap: 5px;
+    align-items: center;
     text-decoration: none;
 }
 
-.brand-name {
-    color: #FFFFFF;
-    font-size: 28px;
-    font-weight: 900;
-    letter-spacing: 3px;
+.brand-logo {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
 }
 
-.brand-dot {
-    color: #888888;
-}
-
-.brand-label {
-    color: #CCCCCC;
-    font-size: 10px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
 
 /* 3. NAVIGATION */
 nav,
