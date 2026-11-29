@@ -62,18 +62,44 @@ header p {
 }
 
 
+
 .brand {
     display: flex;
     align-items: center;
+    gap: 14px;
     text-decoration: none;
+    flex-shrink: 0;
 }
 
 .brand-logo {
-    height: 78px;
+    height: 68px;
     width: auto;
     object-fit: contain;
     display: block;
 }
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.brand-title {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.brand-subtitle {
+    color: #AAAAAA;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
 
 
 /* 3. NAVIGATION */
