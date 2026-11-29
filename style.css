@@ -69,8 +69,8 @@ header p {
 }
 
 .brand-logo {
-    width: 150px;
-    height: 65px;
+    height: 78px;
+    width: auto;
     object-fit: contain;
     display: block;
 }
