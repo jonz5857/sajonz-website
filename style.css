@@ -34,6 +34,7 @@ a {
     transition: all 0.3s ease;
 }
 
+
 /* 2. HEADER */
 header,
 .site-header {
@@ -43,12 +44,15 @@ header,
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 25px;
-    padding: 20px 7%;
+    gap: 30px;
+    padding: 14px 7%;
     background: #333333;
     color: #FFFFFF;
     border-bottom: 1px solid #888888;
+    min-height: 72px;
+    box-sizing: border-box;
 }
+
 
 header h2 {
     color: #FFFFFF;
@@ -103,21 +107,17 @@ header p {
 
 
 /* 3. NAVIGATION */
+
 nav,
 header nav,
 .main-nav {
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    padding: 14px 5%;
-    background: #333333;
-}
-
-header nav {
     justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: 26px;
     padding: 0;
+    background: transparent;
 }
 
 nav a,
@@ -129,24 +129,14 @@ header nav a,
     letter-spacing: 1px;
     text-decoration: none;
     text-transform: uppercase;
+    white-space: nowrap;
+    transition: color 0.3s ease;
 }
 
 nav a:hover,
 header nav a:hover,
 .main-nav a:hover {
-    color: #888888;
-}
-
-/* 4. HOME / HERO SECTION */
-#home {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 55px;
-    min-height: 600px;
-    padding: 85px 8%;
-    background: #FFFFFF;
-    color: #333333;
+    color: #BBBBBB;
 }
 
 .hero-text,
@@ -723,6 +713,16 @@ footer a:hover {
         padding: 20px 5%;
     }
 
+/* SMART AUTO-HIDE HEADER */
+.site-header {
+    transition: transform 0.35s ease-in-out;
+    will-change: transform;
+}
+
+.site-header.header-hidden {
+    transform: translateY(-120%) !important;
+    pointer-events: none;
+}
     header nav,
     .main-nav {
         width: 100%;

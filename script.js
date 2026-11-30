@@ -189,3 +189,21 @@ setInterval(loadLatestVideos, 10 * 60 * 1000);
     }
 }
 
+
+
+// SMART HEADER
+const header = document.querySelector(".site-header");
+
+let lastScrollY = window.scrollY;
+
+window.addEventListener("scroll", function () {
+    const currentScrollY = window.scrollY;
+
+    if (currentScrollY < 80 || currentScrollY < lastScrollY) {
+        header.classList.remove("header-hidden");
+    } else if (currentScrollY > lastScrollY) {
+        header.classList.add("header-hidden");
+    }
+
+    lastScrollY = currentScrollY;
+}, { passive: true });
